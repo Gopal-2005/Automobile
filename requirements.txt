@@ -1,0 +1,33 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+
+# AI & External Services
+google-generativeai==0.3.2
+google-api-python-client==2.116.0
+google-auth==2.27.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+gspread==5.12.3
+
+# Database
+asyncpg==0.29.0
+
+# Redis & Caching  
+redis==5.0.1
+
+# HTTP Requests
+requests==2.31.0
+httpx==0.26.0
+
+# CORS
+fastapi-cors==0.0.6
+
+# Production Dependencies
+python-json-logger==2.0.7
+slowapi==0.1.9
+
+# Optional monitoring (uncomment if needed)
+# prometheus-fastapi-instrumentator==6.1.0
